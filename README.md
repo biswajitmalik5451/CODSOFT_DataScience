@@ -53,8 +53,7 @@ Computer Science Engineering Student
 
 ## Acknowledgement
 
-Thanks to CodSoft for providing this internship opportunity to learn and develop practical skills in Data Science and Machine Learning.
-
+I would like to thank CodSoft for providing this valuable internship opportunity, which helped me gain practical experience in Data Science and Machine Learning.
 ---
 
 Note: This repository is maintained for educational and internship purposes.
