@@ -18,8 +18,7 @@ The projects demonstrate practical applications of Python, Data Analysis, Data V
 ## Completed Projects
 
 ### Task 1: Titanic Survival Prediction
-
-Objective: Predict whether a passenger survived the Titanic disaster using passenger information.
+**Objective:** Predict whether a passenger survived the Titanic disaster using passenger information.
 
 - Dataset: Titanic Dataset
 - Models: Logistic Regression, KNN, Decision Tree, Random Forest, SVM
@@ -29,8 +28,7 @@ Objective: Predict whether a passenger survived the Titanic disaster using passe
 [View Task 1](Task1_Titanic/)
 
 ### Task 3: Iris Flower Classification
-
-Objective: Classify Iris flowers into Setosa, Versicolor, or Virginica based on flower measurements.
+**Objective:** Classify Iris flowers into Setosa, Versicolor, or Virginica based on flower measurements.
 
 - Dataset: Iris Dataset
 - Models: Logistic Regression, KNN, Decision Tree, Random Forest, SVM
@@ -40,8 +38,7 @@ Objective: Classify Iris flowers into Setosa, Versicolor, or Virginica based on 
 [View Task 3](Task3_Iris/)
 
 ### Task 4: Sales Prediction Using Python
-
-Objective: Predict product sales based on advertising expenditure across TV, Radio, and Newspaper channels.
+**Objective:** Predict product sales based on advertising expenditure across TV, Radio, and Newspaper channels.
 
 - Dataset: Advertising Sales Dataset
 - Models: Linear Regression, Decision Tree, Random Forest, KNN, SVR
@@ -88,4 +85,4 @@ I enjoy learning new technologies and building practical projects to solve real-
 
 This repository showcases my learning journey and hands-on implementation of Machine Learning concepts through the CodSoft Data Science Internship.
 
-Thank you for visiting my repository!
+**Thank you for visiting my repository!**
