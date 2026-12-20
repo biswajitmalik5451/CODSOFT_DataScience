@@ -18,6 +18,7 @@ The projects demonstrate practical applications of Python, Data Analysis, Data V
 ## Completed Projects
 
 ### Task 1: Titanic Survival Prediction
+
 **Objective:** Predict whether a passenger survived the Titanic disaster using passenger information.
 
 - Dataset: Titanic Dataset
@@ -28,6 +29,7 @@ The projects demonstrate practical applications of Python, Data Analysis, Data V
 [View Task 1](Task1_Titanic/)
 
 ### Task 3: Iris Flower Classification
+
 **Objective:** Classify Iris flowers into Setosa, Versicolor, or Virginica based on flower measurements.
 
 - Dataset: Iris Dataset
@@ -38,6 +40,7 @@ The projects demonstrate practical applications of Python, Data Analysis, Data V
 [View Task 3](Task3_Iris/)
 
 ### Task 4: Sales Prediction Using Python
+
 **Objective:** Predict product sales based on advertising expenditure across TV, Radio, and Newspaper channels.
 
 - Dataset: Advertising Sales Dataset
@@ -79,7 +82,7 @@ CODSOFT_DataScience/
 
 ## About Me
 
-Hi, I'm Biswajit Malik, a Computer Science Engineering student passionate about Data Science, Machine Learning, Artificial Intelligence, and Python programming.
+Hi, I'm **Biswajit Malik**, a **Computer Science Engineering student** passionate about Data Science, Machine Learning, Artificial Intelligence, and Python programming.
 
 I enjoy learning new technologies and building practical projects to solve real-world problems.
 
