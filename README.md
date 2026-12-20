@@ -89,3 +89,5 @@ I enjoy learning new technologies and building practical projects to solve real-
 This repository showcases my learning journey and hands-on implementation of Machine Learning concepts through the CodSoft Data Science Internship.
 
 **Thank you for visiting my repository!**
+
+[Visit My GitHub Profile](https://github.com/biswajitmalik5451)
