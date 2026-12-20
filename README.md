@@ -32,19 +32,6 @@ Predicting sales using Python, data analysis, and regression techniques.
 - Scikit-learn
 - Google Colab
 
-## Repository Structure
-
-```text
-CODSOFT_DataScience/
-│
-├── Task1_Titanic/
-├── Task3_Iris/
-├── Task4_Sales/
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
-
 ## Author
 
 Biswajit Malik
@@ -54,6 +41,6 @@ Computer Science Engineering Student
 ## Acknowledgement
 
 I would like to thank CodSoft for providing this valuable internship opportunity, which helped me gain practical experience in Data Science and Machine Learning.
----
+
 
 Note: This repository is maintained for educational and internship purposes.
