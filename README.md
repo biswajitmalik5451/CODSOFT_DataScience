@@ -82,7 +82,9 @@ CODSOFT_DataScience/
 ## About Me
 
 Hi, I'm **Biswajit Malik**, a **Computer Science Engineering student** passionate about Data Science, Machine Learning, Artificial Intelligence, and Python programming.
+
 I enjoy learning new technologies and building practical projects to solve real-world problems.
+
 This repository showcases my learning journey and hands-on implementation of Machine Learning concepts through the CodSoft Data Science Internship.
 
 **Thank you for visiting my repository!**
