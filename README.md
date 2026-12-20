@@ -1,46 +1,86 @@
 # CODSOFT Data Science Internship
 
-Welcome to my Data Science Internship project repository at CodSoft.
+This repository contains my completed projects as part of the CodSoft Data Science Internship*.
 
-This repository contains three Data Science and Machine Learning projects completed as part of my internship.
-
-## Internship Details
-
-- Organization: CodSoft
-- Domain: Data Science
-- Programming Language: Python
-- Environment: Google Colab / Jupyter Notebook
-
-## Projects
-
-### Task 1: Titanic Survival Prediction
-Predicting passenger survival using Machine Learning classification algorithms.
-
-### Task 3: Iris Flower Classification
-Classifying Iris flowers into Setosa, Versicolor, and Virginica using Machine Learning.
-
-### Task 4: Sales Prediction Using Python
-Predicting sales using Python, data analysis, and regression techniques.
+The projects demonstrate practical applications of Python, Data Analysis, Data Visualization, and Machine Learning.
 
 ## Technologies Used
 
 - Python
-- NumPy
 - Pandas
+- NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
 - Google Colab
+- Jupyter Notebook
 
-## Author
+## Completed Projects
 
-Biswajit Malik
+### Task 1: Titanic Survival Prediction
+Objective: Predict whether a passenger survived the Titanic disaster using passenger information.
 
-Computer Science Engineering Student
+- Dataset: Titanic Dataset
+- Models: Logistic Regression, KNN, Decision Tree, Random Forest, SVM
+- Best Model: Decision Tree
+- Accuracy: 82.12%
 
-## Acknowledgement
+[View Task 1](Task1_Titanic/)
 
-I would like to thank CodSoft for providing this valuable internship opportunity, which helped me gain practical experience in Data Science and Machine Learning.
+### Task 3: Iris Flower Classification
+Objective: Classify Iris flowers into Setosa, Versicolor, or Virginica based on flower measurements.
 
+- Dataset: Iris Dataset
+- Models: Logistic Regression, KNN, Decision Tree, Random Forest, SVM
+- Best Model: SVM
+- Accuracy: 96.67%
 
-Note: This repository is maintained for educational and internship purposes.
+[View Task 3](Task3_Iris/)
+
+### Task 4: Sales Prediction Using Python
+Objective: Predict product sales based on advertising expenditure across TV, Radio, and Newspaper channels.
+
+- Dataset: Advertising Sales Dataset
+- Models: Linear Regression, Decision Tree, Random Forest, KNN, SVR
+- Best Model: Random Forest Regressor
+- R² Score: 95.31%
+
+[View Task 4](Task4_Sales/)
+
+## Repository Structure
+
+```text
+CODSOFT_DataScience/
+│
+├── Task1_Titanic/
+│   ├── README.md
+│   └── Titanic_Survival_Prediction.ipynb
+│
+├── Task3_Iris/
+│   ├── README.md
+│   └── Iris_Flower_Classification.ipynb
+│
+├── Task4_Sales/
+│   ├── README.md
+│   └── Sales_Prediction_Using_Python.ipynb
+│
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+## Internship Progress
+
+| Project | Status |
+|---|---|
+| Task 1 – Titanic Survival Prediction | Completed |
+| Task 3 – Iris Flower Classification | Completed |
+| Task 4 – Sales Prediction | Completed |
+
+## About Me
+
+I am a Computer Science student interested in Data Science, Machine Learning, Artificial Intelligence, and Python programming.
+
+This repository showcases my practical learning and implementation of Machine Learning concepts through the CodSoft Data Science Internship.
+
+Thank you for visiting my repository!
